@@ -1,0 +1,9 @@
+user{
+approved
+BLD|3MR
+12345678908
+none
+cash(25)weapon_m9(198)weapon_ar15(495)weapon_awsm(110)weapon_m1014(88)weapon_akm(330)weapon_uzi(352)
+-13, 0, -17
+0, 180, 0
+}
